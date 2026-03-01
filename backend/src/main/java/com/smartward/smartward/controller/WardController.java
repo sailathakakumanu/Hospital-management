@@ -5,7 +5,7 @@ import com.smartward.smartward.service.WardService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/wards")
 public class WardController {

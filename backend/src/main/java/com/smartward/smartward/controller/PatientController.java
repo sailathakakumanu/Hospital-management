@@ -5,6 +5,7 @@ import com.smartward.smartward.entity.Patient;
 import com.smartward.smartward.service.PatientService;
 import org.springframework.web.bind.annotation.*;
 import java.util.*;
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/patients")
 public class PatientController {

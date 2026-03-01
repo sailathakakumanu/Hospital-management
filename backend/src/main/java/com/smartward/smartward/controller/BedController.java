@@ -5,7 +5,7 @@ import com.smartward.smartward.service.BedService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/beds")
 public class BedController {
